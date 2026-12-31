@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.spec
+
+# PyInstaller 构建目录
+build/
+build_final/
+dist/
+dist_final/
+
+# 打包产物：exe 走本地分发，53MB 不入仓
+*.exe
+
+# 测试输出与日志
+out*/
+verify_out/
+*.tmp
+*_err*.txt
+
+# 编辑器
+.vscode/
+.idea/
